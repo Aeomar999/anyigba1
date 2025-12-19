@@ -1,0 +1,308 @@
+﻿
+> anyigba-app@0.0.0 lint
+> eslint .
+
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\App.jsx
+   1:10  error  'useEffect' is defined but never used      no-unused-vars
+  89:13  error  'user' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\auth\BuyerRegistration.jsx
+    1:20  error  'useEffect' is defined but never used                            no-unused-vars
+  301:35  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  321:33  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\auth\PasswordStrength.jsx
+  2:17  error  'X' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\auth\SellerRegistration.jsx
+  357:77   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  370:47   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  377:46   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  388:114  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  398:114  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  412:114  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  422:114  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\auth\StepIndicator.jsx
+  24:31  error  'isPending' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\ActiveListingsPieChart.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\EngagementTimelineChart.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\InquiryHistory.jsx
+  1:25  error  'ExternalLink' is defined but never used  no-unused-vars
+  1:49  error  'CheckCircle2' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\InquiryTimelineChart.jsx
+   1:8   error  'React' is defined but never used  no-unused-vars
+  24:47  error  'label' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\ListingPerformanceChart.jsx
+   1:8   error  'React' is defined but never used   no-unused-vars
+  13:10  error  'motion' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\PropertyComparison.jsx
+  1:10  error  'useState' is defined but never used  no-unused-vars
+  2:26  error  'Check' is defined but never used     no-unused-vars
+  2:33  error  'X' is defined but never used         no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\PropertyTypeChart.jsx
+  111:30  error  'Info' is not defined  react/jsx-no-undef
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\RecentSearches.jsx
+  1:20  error  'Search' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\RecommendedProperties.jsx
+  1:28  error  'ArrowRight' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\SavedPropertiesWidget.jsx
+  1:17  error  'ArrowRight' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\SellerStatsCards.jsx
+   1:8  error  'React' is defined but never used  no-unused-vars
+  11:5  error  'X' is defined but never used      no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\dashboard\StatCard.jsx
+  2:10  error  'motion' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\landing\FeatureCard.jsx
+  6:82  error  'index' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\landing\StakeholderCard.jsx
+  9:82  error  'index' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\layout\CollapsibleSidebar.jsx
+   31:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                react-refresh/only-export-components
+  189:11  warning  The 'items' logical expression could make the dependencies of useEffect Hook (at line 229) change on every render. To fix this, wrap the initialization of 'items' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\ui\DocumentUpload.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\ui\ImageUpload.jsx
+  1:8   error  'React' is defined but never used      no-unused-vars
+  2:30  error  'ImageIcon' is defined but never used  no-unused-vars
+  3:10  error  'Button' is defined but never used     no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\ui\Modal.jsx
+  1:13  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\ui\PageTransition.jsx
+  2:10  error  'useLocation' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\ui\Select.jsx
+  14:4  error  'ref' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\ui\Skeleton.jsx
+  1:10  error  'cn' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\components\ui\TableHeader.jsx
+  6:97  error  'ariaLabel' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\context\AuthContext.jsx
+  5:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\context\ToastContext.jsx
+  35:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\layouts\DashboardLayout.jsx
+   2:10  error  'motion' is defined but never used                                                          no-unused-vars
+   3:10  error  'useAuth' is defined but never used                                                         no-unused-vars
+  11:37  error  Do not pass children as props. Instead, nest children between the opening and closing tags  react/no-children-prop
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\LandDetails.jsx
+  3:57  error  'CheckCircle' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\LandingPage.jsx
+    7:8    error  'StakeholderCard' is defined but never used                      no-unused-vars
+  244:11   error  'itemVariants' is assigned a value but never used                no-unused-vars
+  264:11   error  'stakeholderCardVariants' is assigned a value but never used     no-unused-vars
+  574:92   error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  574:114  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  595:40   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\PublicListings.jsx
+   3:10  error  'motion' is defined but never used             no-unused-vars
+  14:11  error  'navigate' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\admin\AdminDashboard.jsx
+    5:39  error  'CardDescription' is defined but never used   no-unused-vars
+   19:5   error  'Plus' is defined but never used              no-unused-vars
+   20:5   error  'Filter' is defined but never used            no-unused-vars
+   21:5   error  'Search' is defined but never used            no-unused-vars
+   22:5   error  'Bell' is defined but never used              no-unused-vars
+   23:5   error  'User' is defined but never used              no-unused-vars
+   24:5   error  'CheckCircle2' is defined but never used      no-unused-vars
+   25:5   error  'Clock' is defined but never used             no-unused-vars
+   28:5   error  'Upload' is defined but never used            no-unused-vars
+   29:5   error  'Edit' is defined but never used              no-unused-vars
+   30:5   error  'Trash2' is defined but never used            no-unused-vars
+   40:10  error  'getStatusVariant' is defined but never used  no-unused-vars
+  218:38  error  'surveyId' is defined but never used          no-unused-vars
+  222:35  error  'surveyId' is defined but never used          no-unused-vars
+  242:30  error  'chartTitle' is defined but never used        no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\admin\Analytics.jsx
+   4:10  error  'Card' is defined but never used         no-unused-vars
+   4:16  error  'CardHeader' is defined but never used   no-unused-vars
+   4:28  error  'CardTitle' is defined but never used    no-unused-vars
+   4:39  error  'CardContent' is defined but never used  no-unused-vars
+   6:10  error  'Badge' is defined but never used        no-unused-vars
+  10:3   error  'BarChart3' is defined but never used    no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\admin\LandManagement.jsx
+   51:47  error    'searchTerm' is not defined                                                                                                                                                                                                             no-undef
+   52:50  error    'searchTerm' is not defined                                                                                                                                                                                                             no-undef
+   53:47  error    'searchTerm' is not defined                                                                                                                                                                                                             no-undef
+   61:8   warning  React Hook useMemo has an unnecessary dependency: 'searchTerm'. Either exclude it or remove the dependency array. Outer scope values like 'searchTerm' aren't valid dependencies because mutating them doesn't re-render the component  react-hooks/exhaustive-deps
+   61:16  error    'searchTerm' is not defined                                                                                                                                                                                                             no-undef
+   64:14  error    'sortConfig' is not defined                                                                                                                                                                                                             no-undef
+   67:19  error    'sortConfig' is not defined                                                                                                                                                                                                             no-undef
+   67:39  error    'sortConfig' is not defined                                                                                                                                                                                                             no-undef
+   68:24  error    'sortConfig' is not defined                                                                                                                                                                                                             no-undef
+   70:19  error    'sortConfig' is not defined                                                                                                                                                                                                             no-undef
+   70:39  error    'sortConfig' is not defined                                                                                                                                                                                                             no-undef
+   71:24  error    'sortConfig' is not defined                                                                                                                                                                                                             no-undef
+   75:8   warning  React Hook useMemo has an unnecessary dependency: 'sortConfig'. Either exclude it or remove the dependency array. Outer scope values like 'sortConfig' aren't valid dependencies because mutating them doesn't re-render the component  react-hooks/exhaustive-deps
+   75:24  error    'sortConfig' is not defined                                                                                                                                                                                                             no-undef
+   98:9   error    'setSortConfig' is not defined                                                                                                                                                                                                          no-undef
+  101:11  error    'tableColumns' is assigned a value but never used                                                                                                                                                                                       no-unused-vars
+  134:48  error    'searchTerm' is not defined                                                                                                                                                                                                             no-undef
+  135:58  error    'setSearchTerm' is not defined                                                                                                                                                                                                          no-undef
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\admin\Notifications.jsx
+   73:11  error  'containerVariants' is assigned a value but never used           no-unused-vars
+  184:78  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\admin\Reports.jsx
+   6:10  error    'Input' is defined but never used                                                                                                                                                                                   no-unused-vars
+  22:11  warning  The 'reports' array makes the dependencies of useMemo Hook (at line 42) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'reports' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\admin\Security.jsx
+  10:3   error  'Key' is defined but never used                         no-unused-vars
+  14:3   error  'User' is defined but never used                        no-unused-vars
+  16:3   error  'AlertTriangle' is defined but never used               no-unused-vars
+  44:11  error  'containerVariants' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\admin\SurveyTasks.jsx
+  18:5  error  'ArrowUpDown' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\admin\UserManagement.jsx
+  33:11  warning  The 'users' array makes the dependencies of useMemo Hook (at line 47) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'users' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\buyer\BuyerDashboard.jsx
+    4:16  error  'CardHeader' is defined but never used             no-unused-vars
+    4:28  error  'CardTitle' is defined but never used              no-unused-vars
+   12:5   error  'Filter' is defined but never used                 no-unused-vars
+   17:5   error  'DollarSign' is defined but never used             no-unused-vars
+   18:5   error  'Home' is defined but never used                   no-unused-vars
+   19:5   error  'Building' is defined but never used               no-unused-vars
+   20:5   error  'Calendar' is defined but never used               no-unused-vars
+   21:5   error  'User' is defined but never used                   no-unused-vars
+   23:5   error  'Clock' is defined but never used                  no-unused-vars
+   76:23  error  'setInquiries' is assigned a value but never used  no-unused-vars
+  146:44  error  'propertyName' is defined but never used           no-unused-vars
+  150:45  error  'propertyName' is defined but never used           no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\buyer\ExploreLands.jsx
+  4:16  error  'CardHeader' is defined but never used  no-unused-vars
+  4:28  error  'CardTitle' is defined but never used   no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\buyer\Notifications.jsx
+   12:3   error  'User' is defined but never used                                 no-unused-vars
+   76:11  error  'containerVariants' is assigned a value but never used           no-unused-vars
+  187:78  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\buyer\SavedProperties.jsx
+  4:16  error  'CardHeader' is defined but never used  no-unused-vars
+  4:28  error  'CardTitle' is defined but never used   no-unused-vars
+  9:3   error  'Heart' is defined but never used       no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\buyer\Subscription.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\lawyer\LawyerDashboard.jsx
+   1:10  error  'useState' is defined but never used       no-unused-vars
+   8:5   error  'CheckCircle' is defined but never used    no-unused-vars
+  16:8   error  'AnalyticsCard' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\lawyer\LegalTasks.jsx
+  2:10  error  'motion' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\seller\Analytics.jsx
+   5:16  error  'CardHeader' is defined but never used         no-unused-vars
+   5:28  error  'CardTitle' is defined but never used          no-unused-vars
+   8:10  error  'Badge' is defined but never used              no-unused-vars
+  22:5   error  'X' is defined but never used                  no-unused-vars
+  29:11  error  'location' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\seller\EditListing.jsx
+  10:10  error  'motion' is defined but never used             no-unused-vars
+  16:11  error  'location' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\seller\ListingDetails.jsx
+   8:10  error  'motion' is defined but never used             no-unused-vars
+  32:11  error  'location' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\seller\MyListings.jsx
+  41:11  error  'location' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\seller\Notifications.jsx
+   19:5   error  'Filter' is defined but never used                      no-unused-vars
+  149:11  error  'containerVariants' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\seller\SellerDashboard.jsx
+  2:23  error  'useLocation' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\seller\SurveyRequests.jsx
+   25:5   error  'Filter' is defined but never used                       no-unused-vars
+   33:5   error  'X' is defined but never used                            no-unused-vars
+   42:11  error  'location' is assigned a value but never used            no-unused-vars
+  101:11  error  'availableSurveyors' is assigned a value but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\settings\AccountSettings.jsx
+   24:5   error  'FileText' is defined but never used                             no-unused-vars
+  589:78  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  847:36  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  861:49  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\surveyor\MyTasks.jsx
+   7:10  error    'Badge' is defined but never used                                                                                                                                                                               no-unused-vars
+  15:3   error    'MapPin' is defined but never used                                                                                                                                                                              no-unused-vars
+  18:10  error    'getStatusVariant' is defined but never used                                                                                                                                                                    no-unused-vars
+  25:11  warning  The 'tasks' array makes the dependencies of useMemo Hook (at line 37) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'tasks' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\surveyor\Notifications.jsx
+   13:3   error  'MapPin' is defined but never used                               no-unused-vars
+   14:3   error  'FileText' is defined but never used                             no-unused-vars
+   76:11  error  'containerVariants' is assigned a value but never used           no-unused-vars
+  187:78  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\surveyor\Performance.jsx
+   4:10  error  'Card' is defined but never used         no-unused-vars
+   4:16  error  'CardHeader' is defined but never used   no-unused-vars
+   4:28  error  'CardTitle' is defined but never used    no-unused-vars
+   4:39  error  'CardContent' is defined but never used  no-unused-vars
+   6:10  error  'Badge' is defined but never used        no-unused-vars
+  10:3   error  'BarChart3' is defined but never used    no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\surveyor\SurveyReport.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\surveyor\SurveyorDashboard.jsx
+  80:39  error  'propertyName' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\surveyor\TaskDetails.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\testing\SidebarTestPage.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\Jerry\Desktop\ANYIGBA\src\pages\testing\TestPage.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+Γ£û 173 problems (164 errors, 9 warnings)
+
